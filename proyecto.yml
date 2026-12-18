@@ -30,6 +30,18 @@ repos:
     repo: "robert-flo/omarchy-personal-archive-2026-09"
     rama: "personal"
     nota: "histórico pre-2026-09, solo lectura"
+  - dir: "omarchy-bluesky-theme"
+    repo: "robert-flo/omarchy-bluesky-theme"
+    rama: "master"
+    nota: "Light Omarchy theme with pale sky backgrounds and clear blue accents"
+  - dir: "omarchy-config"
+    repo: "robert-flo/omarchy-config"
+    rama: "main"
+    nota: "Sin descripción en GitHub"
+  - dir: "omarchy-setup-omapager"
+    repo: "robert-flo/omarchy-setup-omapager"
+    rama: "main"
+    nota: "Sin descripción en GitHub"
 # Specs en curso: ref = dueño/repo#N, orden entero, exactamente uno con primero: true.
 specs: []
 notas: |
