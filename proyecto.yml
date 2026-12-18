@@ -42,6 +42,14 @@ repos:
     repo: "robert-flo/omarchy-setup-omapager"
     rama: "main"
     nota: "Sin descripción en GitHub"
+  - dir: "BlueSky"
+    repo: "robert-flo/BlueSky"
+    rama: "main"
+    nota: "Sin descripción en GitHub"
+  - dir: "LEGACY-niri-omarchy-playbooks"
+    repo: "robert-flo/LEGACY-niri-omarchy-playbooks"
+    rama: "master"
+    nota: "Playbooks: Omarchy + niri/Clavis desktop setup (living docs for humans and agents)"
 # Specs en curso: ref = dueño/repo#N, orden entero, exactamente uno con primero: true.
 specs: []
 notas: |
